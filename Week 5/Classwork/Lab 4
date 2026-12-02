@@ -92,6 +92,14 @@ def Maximum(a, b):
     elif b > a:
         print(b, "is larger")
 
+# Lab 4-13
+
+def circle_area(radius):
+    Area = 3.14159 * (radius ^ 2)
+    print("The Area is", Area)
+
+radius = int(input("What is the radius?"))
+circle = circle_area(radius)
 a = int(input("What is a?"))
 b = int(input("What is b?"))
 comparison = Maximum(a, b)
