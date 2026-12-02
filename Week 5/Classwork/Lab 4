@@ -74,3 +74,13 @@ def calculate_shipping(package_weight, distance_miles):
 
 print("The total cost is", calculate_shipping(12,250), "$")
 
+# Lab 4-10
+
+def get_rectangle(lenght, height):
+    area = lenght * height
+    print("The Area is", area)
+
+x = int(input("What is the length?"))
+y = int(input("What is the height"))
+rectangle = get_rectangle(x,y)
+    
