@@ -83,4 +83,15 @@ def get_rectangle(lenght, height):
 x = int(input("What is the length?"))
 y = int(input("What is the height"))
 rectangle = get_rectangle(x,y)
-    
+
+# Lab 4-11
+
+def Maximum(a, b):
+    if a > b:
+        print(a, "is larger")
+    elif b > a:
+        print(b, "is larger")
+
+a = int(input("What is a?"))
+b = int(input("What is b?"))
+comparison = Maximum(a, b)
